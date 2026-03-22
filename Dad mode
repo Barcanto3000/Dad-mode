@@ -1,0 +1,71 @@
+Here’s the full dad-mode/index.html content I just created, so you can read or reuse it from here:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dad Mode – Bitcoin, Real Estate, and an AI Coworker</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; margin: 0; padding: 0; line-height: 1.6; color: #111827; }
+    header { padding: 3rem 1.5rem; text-align: center; background: #f5f7fb; }
+    header h1 { margin: 0 0 0.5rem; font-size: 2.3rem; }
+    header p { margin: 0.25rem 0; max-width: 640px; margin-left: auto; margin-right: auto; }
+    .btn { display: inline-block; margin-top: 1.5rem; padding: 0.75rem 1.75rem; background: #111827; color: #fff; text-decoration: none; border-radius: 999px; font-weight: 600; }
+    .btn:hover { background: #1f2937; }
+    main { max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+    section { margin-bottom: 2rem; }
+    h2 { margin-top: 0; margin-bottom: 0.5rem; font-size: 1.6rem; }
+    ul { padding-left: 1.25rem; }
+    .muted { color: #6b7280; font-size: 0.9rem; }
+    footer { text-align: center; padding: 1.5rem; font-size: 0.85rem; color: #6b7280; border-top: 1px solid #e5e7eb; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dad Mode</h1>
+    <p>Bitcoin, real estate, and an AI coworker – a simple plan for your kid’s future.</p>
+    <p class="muted">Draft site for the second guide. We’ll wire checkout once the PDF is ready.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What this guide is about</h2>
+      <p><strong>Dad Mode</strong> is a short, practical guide for parents who have (or want) hard assets like Bitcoin and rentals, and who also want a clear, written plan for their kid – not just for themselves.</p>
+      <p>It’s written from Antonio’s perspective as a dad, real estate investor (nearly 50 rental units), and Bitcoin holder who also runs an AI coworker on a small Mac mini.</p>
+    </section>
+
+    <section>
+      <h2>Who it’s for</h2>
+      <ul>
+        <li>Dads (and parents) with or without existing exposure to Bitcoin and real estate.</li>
+        <li>People who feel responsible for their kid’s future but don’t have a written plan.</li>
+        <li>Those curious about AI as a second brain, without wanting to be “tech people.”</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What you’ll walk away with</h2>
+      <ul>
+        <li>A simple, written plan for how your assets fit into your kid’s future.</li>
+        <li>A “For My Kid” letter/plan you can update over time.</li>
+        <li>A basic asset map and an operating rhythm so this doesn’t just sit in a drawer.</li>
+      </ul>
+      <p class="muted">The guide is still in progress. Once the first version is finished, this page will link to the live checkout.</p>
+    </section>
+
+    <section>
+      <h2>Why listen to Antonio?</h2>
+      <p>Antonio has spent 15+ years building a real estate portfolio (~50 rental units), stacking Bitcoin and metals, and now building an AI‑powered online business. He’s a dad first, and this guide is about how he thinks through all of that with his daughter in mind.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Dad Mode · Antonio Barcelona</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
